@@ -1,7 +1,7 @@
 {
   "id": "./index.html",
-  "name": "Đọc cho hay",
-  "short_name": "TTHN",
+  "name": "Monolith",
+  "short_name": "Monolith",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#121212",
